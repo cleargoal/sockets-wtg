@@ -1,0 +1,15 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+    paths:
+        - app
+        - database
+        - routes
+
+    # Level 0 is the loosest, level 9 is the strictest
+    # Start with level 5 for a good balance
+    level: 5
+
+    excludePaths:
+        - app/Http/Controllers/Auth/*
